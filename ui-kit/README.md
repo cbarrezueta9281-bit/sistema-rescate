@@ -10,7 +10,7 @@ Adaptación del sistema de componentes visuales de la referencia **ui-kit-rescat
 - `style.css`: variables, estilos, componentes y diseño adaptable.
 
 ## Cómo ejecutarlo
-Abre `index.html` en el navegador. También puedes abrir el proyecto en Visual Studio Code y utilizar Live Server.
+Abre `ui-kit/index.html` en el navegador. También puedes abrir el proyecto en Visual Studio Code y utilizar Live Server.
 
 ## Componentes incluidos
 
@@ -21,7 +21,8 @@ Abre `index.html` en el navegador. También puedes abrir el proyecto en Visual S
 | Botón crítico | `btn btn-danger` |
 | Campo de formulario | `field`, `label`, `input` |
 | Tarjeta de caso | `case-card`, `case-body` |
-| Etiqueta de estado | `badge badge-high / badge-medium / badge-success / badge-info` |
+| Urgencia alta, media y baja | `badge badge-high / badge-medium / badge-low` |
+| Estado / información | `badge badge-success / badge-info` |
 | Alertas | `alert alert-success / alert-warning / alert-error` |
 | Distribución | `component-grid`, `showcase`, `tokens` |
 
@@ -49,3 +50,22 @@ Ejemplo de componentes:
 
 ## Alcance
 Es un UI Kit demostrativo de interfaz. Los formularios y botones no están conectados a una API ni a una base de datos; no registran ni gestionan rescates reales.
+
+## Variables CSS principales
+
+Las variables se definen en `:root` para mantener una paleta coherente:
+- `--color-primary`: color primario.
+- `--color-secondary`: color secundario.
+- `--color-success`: estado exitoso.
+- `--color-error`: estado de error.
+- `--color-warning`: advertencias.
+- `--color-low`: urgencia baja.
+
+La regla universal `* { box-sizing: border-box; }` facilita el control del modelo de cajas.
+
+## Flujo Git solicitado
+
+1. Crear la rama `develop` desde `main`.
+2. Crear `feature/ui-kit` desde `develop`.
+3. Registrar los cambios con commits descriptivos en `feature/ui-kit`.
+4. Abrir una solicitud de integración hacia `develop` y fusionarla después de revisar los archivos.
