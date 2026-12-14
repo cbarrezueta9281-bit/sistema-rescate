@@ -3,64 +3,127 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sistema de control de rescate y adopción animal.">
-  <title>Patitas - Inicio</title>
+  <meta name="description" content="Kit de componentes visuales para Patitas, sistema de rescate y adopción animal.">
+  <title>Patitas | UI Kit - Design System</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Patitas: Rescate y Adopción Animal</h1>
-    <p>Una oportunidad para cada animal que necesita un hogar.</p>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="index.html" aria-current="page">Inicio</a></li>
-        <li><a href="reportar.html">Reportar un animal</a></li>
-        <li><a href="rescates.html">Registro de rescates</a></li>
-      </ul>
-    </nav>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Patitas, inicio">
+        <span class="brand-mark" aria-hidden="true">🐾</span>
+        <span>Patitas <small>Rescate y adopción</small></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#colores">Colores</a>
+        <a href="#botones">Botones</a>
+        <a href="#formularios">Formularios</a>
+        <a href="#tarjetas">Tarjetas</a>
+        <a href="#alertas">Alertas</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section aria-labelledby="bienvenida">
-      <h2 id="bienvenida">Bienvenidos a Patitas</h2>
-      <p>Este prototipo representa la estructura de un sistema web para registrar reportes de animales en situación de abandono o peligro y consultar los rescates realizados.</p>
-      <p><a href="reportar.html">Realizar un reporte</a></p>
+  <main id="contenido" class="container">
+    <section class="hero">
+      <p class="eyebrow">SISTEMA DE DISEÑO · ACTIVIDAD #5</p>
+      <h1>Biblioteca de componentes UI</h1>
+      <p class="hero-copy">Una línea visual clara, accesible y reutilizable para organizar reportes, rescates y adopciones de animales.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#componentes">Explorar componentes</a>
+        <a class="btn btn-secondary" href="README.md">Guía de uso</a>
+      </div>
     </section>
 
-    <section aria-labelledby="objetivos">
-      <h2 id="objetivos">Nuestros objetivos</h2>
-      <article>
-        <h3>Atención oportuna</h3>
-        <p>Facilitar el registro de animales que necesitan ayuda.</p>
-      </article>
-      <article>
-        <h3>Seguimiento</h3>
-        <p>Organizar la información de los casos de rescate.</p>
-      </article>
-      <article>
-        <h3>Adopción responsable</h3>
-        <p>Promover que los animales rescatados encuentren un hogar seguro.</p>
-      </article>
+    <section id="colores" class="section">
+      <div class="section-heading"><div><p class="eyebrow">01 · IDENTIDAD VISUAL</p><h2>Paleta corporativa</h2></div><p>Variables CSS centralizadas para mantener consistencia.</p></div>
+      <div class="color-grid">
+        <article class="color-swatch"><span class="swatch primary"></span><strong>Primario</strong><code>#247A50</code></article>
+        <article class="color-swatch"><span class="swatch secondary"></span><strong>Secundario</strong><code>#E7A83E</code></article>
+        <article class="color-swatch"><span class="swatch success"></span><strong>Éxito</strong><code>#21865B</code></article>
+        <article class="color-swatch"><span class="swatch danger"></span><strong>Error / peligro</strong><code>#C74747</code></article>
+        <article class="color-swatch"><span class="swatch warning"></span><strong>Advertencia</strong><code>#F2C45C</code></article>
+      </div>
     </section>
 
-    <section aria-labelledby="pasos">
-      <h2 id="pasos">¿Cómo funciona?</h2>
-      <ol>
-        <li>La ciudadanía identifica un animal que necesita ayuda.</li>
-        <li>Completa el formulario de reporte con la información disponible.</li>
-        <li>El equipo responsable revisa y registra el caso.</li>
-        <li>Se realiza el seguimiento del rescate y de su posible adopción.</li>
-      </ol>
+    <section id="componentes" class="section">
+      <div class="section-heading"><div><p class="eyebrow">02 · COMPONENTES</p><h2>Elementos reutilizables</h2></div><p>Ejemplos funcionales de los estilos definidos en style.css.</p></div>
+      <div class="demo-grid">
+        <article id="botones" class="panel">
+          <p class="eyebrow">COMPONENTE 01</p><h3>Botones</h3>
+          <p class="muted">Acciones principales, secundarias y destructivas.</p>
+          <div class="button-row">
+            <button class="btn btn-primary" type="button">Registrar reporte</button>
+            <button class="btn btn-secondary" type="button">Ver detalles</button>
+            <button class="btn btn-danger" type="button">Eliminar caso</button>
+          </div>
+          <p class="hint">Prueba los estados hover y focus usando el mouse o la tecla Tab.</p>
+        </article>
+
+        <article id="formularios" class="panel">
+          <p class="eyebrow">COMPONENTE 02</p><h3>Formulario</h3>
+          <p class="muted">Campos con etiquetas y foco visible.</p>
+          <form class="sample-form" action="#" method="get">
+            <label for="animal">Nombre del animal</label>
+            <input id="animal" name="animal" type="text" placeholder="Ej. Luna" required>
+            <label for="urgencia">Nivel de urgencia</label>
+            <select id="urgencia" name="urgencia">
+              <option value="">Seleccione una opción</option>
+              <option>Alta</option><option>Media</option><option>Baja</option>
+            </select>
+            <button class="btn btn-primary" type="submit">Guardar ejemplo</button>
+          </form>
+          <p class="hint">Demostración visual: no envía ni almacena información.</p>
+        </article>
+
+        <article id="tarjetas" class="panel panel-wide">
+          <p class="eyebrow">COMPONENTE 03</p><h3>Tarjetas de animales</h3>
+          <p class="muted">Contenedores con sombra y bordes redondeados.</p>
+          <div class="animal-grid">
+            <article class="animal-card">
+              <div class="animal-visual dog" aria-hidden="true">🐶</div>
+              <div class="animal-info"><span class="badge badge-high">Urgencia alta</span><h4>Max</h4><p>Canino · Encontrado en el parque central.</p><button class="btn btn-primary btn-small" type="button">Ver caso</button></div>
+            </article>
+            <article class="animal-card">
+              <div class="animal-visual cat" aria-hidden="true">🐱</div>
+              <div class="animal-info"><span class="badge badge-medium">Urgencia media</span><h4>Michi</h4><p>Felino · Requiere valoración y alimento.</p><button class="btn btn-secondary btn-small" type="button">Ver caso</button></div>
+            </article>
+            <article class="animal-card">
+              <div class="animal-visual puppy" aria-hidden="true">🐾</div>
+              <div class="animal-info"><span class="badge badge-low">Urgencia baja</span><h4>Rocky</h4><p>Canino · En observación preventiva.</p><button class="btn btn-primary btn-small" type="button">Ver caso</button></div>
+            </article>
+          </div>
+        </article>
+
+        <article id="alertas" class="panel">
+          <p class="eyebrow">COMPONENTE 04</p><h3>Alertas y estados</h3>
+          <p class="muted">Etiquetas para reconocer rápidamente la prioridad.</p>
+          <div class="badge-list"><span class="badge badge-high">Alta</span><span class="badge badge-medium">Media</span><span class="badge badge-low">Baja</span><span class="badge badge-success">Rescatado</span><span class="badge badge-neutral">En revisión</span></div>
+          <div class="notice notice-success" role="status"><strong>Registro actualizado.</strong> El caso fue guardado como ejemplo visual.</div>
+          <div class="notice notice-warning" role="status"><strong>Atención:</strong> verificar la ubicación antes de asignar el rescate.</div>
+        </article>
+
+        <article class="panel">
+          <p class="eyebrow">05 · ACCESIBILIDAD</p><h3>Uso responsable</h3>
+          <ul class="feature-list">
+            <li>Etiquetas asociadas a cada campo.</li>
+            <li>Foco visible y navegación por teclado.</li>
+            <li>Contraste y estados que no dependen solo del color.</li>
+            <li>Diseño adaptable a móviles y escritorio.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <aside>
-      <h2>Compromiso con el bienestar animal</h2>
-      <p>Si encuentras un animal en peligro, proporciona una ubicación clara y evita exponerte a situaciones de riesgo.</p>
-    </aside>
+    <section class="section closing">
+      <p class="eyebrow">PATITAS · UI KIT</p>
+      <h2>Una interfaz coherente para ayudar mejor.</h2>
+      <p>Los componentes se pueden reutilizar en las páginas del sistema de rescate y adopción animal.</p>
+      <a class="btn btn-primary" href="https://github.com/cbarrezueta9281-bit/sistema-rescate">Ver repositorio en GitHub</a>
+    </section>
   </main>
 
-  <footer>
-    <p>Proyecto académico de maquetación estructural con HTML5.</p>
-    <p><a href="reportar.html">Reportar un caso</a> | <a href="rescates.html">Consultar rescates</a></p>
-  </footer>
+  <footer class="site-footer"><div class="container"><p>Proyecto académico · HTML5 y CSS3 puro · Actividad #5</p></div></footer>
 </body>
 </html>
