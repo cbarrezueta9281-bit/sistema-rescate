@@ -70,3 +70,23 @@ La página es una demostración visual de componentes. Los botones no ejecutan o
 
 ## Repositorio
 https://github.com/cbarrezueta9281-bit/sistema-rescate
+
+
+## Control de versiones — Actividad #5
+
+La implementación del UI Kit se organiza en la rama `feature/ui-kit` y se integra en `develop` mediante una solicitud de incorporación (Pull Request). Para reproducir el flujo de trabajo local:
+
+```bash
+git checkout develop
+git pull origin develop
+git checkout -b feature/ui-kit
+git add index.html style.css README.md
+git commit -m "feat: desarrollar libreria de componentes UI"
+git push -u origin feature/ui-kit
+git checkout develop
+git pull origin develop
+git merge --no-ff feature/ui-kit
+git push origin develop
+```
+
+> Nota: si la rama `feature/ui-kit` ya existe localmente, utiliza `git checkout feature/ui-kit` en lugar de crearla nuevamente con `-b`.
