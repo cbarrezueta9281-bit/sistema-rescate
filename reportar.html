@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Formulario para reportar animales que necesitan rescate.">
   <title>Patitas - Reportar animal</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <h1>Reportar un animal</h1>
-    <nav aria-label="Navegación principal">
+<body class="page-report">
+  <header class="site-header">
+    <div class="container page-heading"><p class="eyebrow">PATITAS · SISTEMA DE RESCATE</p><h1>Reportar un animal</h1></div>
+    <nav class="container page-nav" aria-label="Navegación principal">
       <ul>
         <li><a href="index.html">Inicio</a></li>
         <li><a href="reportar.html" aria-current="page">Reportar un animal</a></li>
@@ -18,11 +19,11 @@
     </nav>
   </header>
 
-  <main>
-    <section aria-labelledby="instrucciones">
+  <main class="container page-main">
+    <section class="panel page-panel" aria-labelledby="instrucciones">
       <h2 id="instrucciones">Formulario de reporte</h2>
       <p>Completa los campos obligatorios para describir el caso. Los datos de este prototipo no se envían a un servidor.</p>
-      <form action="#" method="get">
+      <form class="report-form" action="#" method="get">
         <fieldset>
           <legend>Información de la persona que reporta</legend>
           <p>
@@ -89,9 +90,9 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer"><div class="container">
     <p><a href="index.html">Volver al inicio</a> | <a href="rescates.html">Ver registro de rescates</a></p>
     <p>Prototipo académico HTML5. No almacena ni transmite reportes.</p>
-  </footer>
+  </div></footer>
 </body>
 </html>
