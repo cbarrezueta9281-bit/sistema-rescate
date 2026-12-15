@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Consulta de ejemplo de animales registrados para rescate.">
   <title>Patitas - Registro de rescates</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <h1>Registro de rescates</h1>
-    <nav aria-label="Navegación principal">
+<body class="page-rescues">
+  <header class="site-header">
+    <div class="container page-heading"><p class="eyebrow">PATITAS · SISTEMA DE RESCATE</p><h1>Registro de rescates</h1></div>
+    <nav class="container page-nav" aria-label="Navegación principal">
       <ul>
         <li><a href="index.html">Inicio</a></li>
         <li><a href="reportar.html">Reportar un animal</a></li>
@@ -18,11 +19,11 @@
     </nav>
   </header>
 
-  <main>
-    <section aria-labelledby="listado">
+  <main class="container page-main">
+    <section class="panel page-panel table-panel" aria-labelledby="listado">
       <h2 id="listado">Casos registrados (datos de ejemplo)</h2>
       <p>La siguiente tabla contiene información ficticia utilizada únicamente para demostrar la estructura HTML.</p>
-      <table>
+      <table class="responsive-table">
         <caption>Listado de animales reportados y su estado de atención</caption>
         <thead>
           <tr>
@@ -59,7 +60,7 @@
       </table>
     </section>
 
-    <section aria-labelledby="estados">
+    <section class="panel page-panel" aria-labelledby="estados">
       <h2 id="estados">Descripción de los estados</h2>
       <dl>
         <dt>Pendiente de atención</dt>
@@ -71,7 +72,7 @@
       </dl>
     </section>
 
-    <section aria-labelledby="proceso">
+    <section class="panel page-panel" aria-labelledby="proceso">
       <h2 id="proceso">Etapas del proceso</h2>
       <ol>
         <li>Recepción del reporte.</li>
@@ -82,9 +83,9 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer"><div class="container">
     <p><a href="index.html">Volver al inicio</a> | <a href="reportar.html">Registrar un reporte</a></p>
     <p>Proyecto académico de control de rescate y adopción animal.</p>
-  </footer>
+  </div></footer>
 </body>
 </html>
